@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - CEN</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+        
+        :root {
+            --primary-color: #1e3a8a;
+            --secondary-color: #f8fafc;
+            --accent-color: #fbbf24;
+            --success-color: #10b981;
+            --text-color: #1e293b;
+            --light-text-color: #64748b;
+            --white: #ffffff;
+            --gradient-1: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            --gradient-2: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+            --gradient-3: linear-gradient(135deg, #1e3a8a 0%, #fbbf24 100%);
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            scroll-behavior: smooth;
+        }
+
+        /* --- Header Canva-style --- */
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(99, 102, 241, 0.1);
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: var(--shadow-sm);
+        }
+        .logo-link {
+            transition: transform 0.3s ease;
+        }
+        .logo-link:hover {
+            transform: scale(1.05);
+        }
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+        .nav-menu a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .nav-menu a:hover {
+            background-color: rgba(99, 102, 241, 0.1);
+            color: var(--primary-color);
+        }
+        .nav-cta {
+            background: var(--gradient-1) !important;
+            color: white !important;
+            padding: 0.75rem 1.5rem !important;
+            border-radius: 25px !important;
+            font-weight: 600 !important;
+            box-shadow: var(--shadow-md);
+        }
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* --- Estilos de la página de subsección --- */
+        .subpage-hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 8rem 5%;
+            text-align: center;
+        }
+        .subpage-hero-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            line-height: 1.1;
+        }
+        .subpage-content {
+            padding: 4rem 5%;
+        }
+        .subpage-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            margin-bottom: 3rem;
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+        }
+        .subpage-section h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 1rem;
+        }
+        .subpage-section h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            color: var(--text-color);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        .subpage-section p {
+            font-size: 1.1rem;
+            color: var(--light-text-color);
+            margin-bottom: 1.5rem;
+        }
+        .subpage-section ul {
+            list-style-type: disc;
+            padding-left: 2rem;
+            color: var(--light-text-color);
+            margin-bottom: 1.5rem;
+        }
+        .subpage-section ul li {
+            margin-bottom: 0.5rem;
+        }
+        .subpage-section a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+        .subpage-section a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Footer Canva-style --- */
+        .footer {
+            background: var(--text-color);
+            color: white;
+            padding: 4rem 5% 2rem;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        .footer-section h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--accent-color);
+        }
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            line-height: 1.8;
+            transition: color 0.3s ease;
+        }
+        .footer-section a:hover { color: var(--accent-color); }
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        @media (max-width: 768px) {
+            .header {
+                padding: 1rem 3%;
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .nav-menu {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo-link" aria-label="Volver a la página de inicio">
+            <img src="http://googleusercontent.com/image_generation_content/0" alt="Logotipo del Centro Educativo del Norte" class="logo-img">
+        </a>
+        <nav class="nav-menu" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="index.html#servicios">Servicios</a>
+            <a href="index.html#nosotros">Nosotros</a>
+            <a href="index.html#contacto">Contacto</a>
+            <a href="index.html#contacto" class="nav-cta">Inscríbete</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="subpage-hero">
+            <div class="subpage-section" style="background: none; box-shadow: none;">
+                <h1 class="subpage-hero-title">Política de Privacidad</h1>
+            </div>
+        </section>
+
+        <section class="subpage-content">
+            <div class="subpage-section">
+                <h2>1. Introducción y Compromiso</h2>
+                <p>El <strong>Centro Educativo del Norte (CEN)</strong>, con domicilio en 12 av. A 11 - 63, zona 17 Finca Vista Hermosa, Guatemala, se compromete a proteger la privacidad y los datos personales de nuestros estudiantes, padres de familia, personal docente y administrativo, y visitantes de nuestro sitio web. La presente política de privacidad describe cómo recopilamos, utilizamos, almacenamos y protegemos la información personal en cumplimiento de la legislación aplicable en Guatemala.</p>
+
+                <h2>2. Información que Recopilamos</h2>
+                <p>Recopilamos información personal de diversas fuentes, incluyendo:</p>
+                <ul>
+                    <li><strong>Información proporcionada por usted:</strong> Datos de identificación (nombre, dirección, número de identificación), datos de contacto (teléfono, correo electrónico), datos académicos y médicos del estudiante, información financiera para pagos, y cualquier otro dato necesario para la inscripción y el desarrollo educativo.</li>
+                    <li><strong>Información de nuestro sitio web y servicios digitales:</strong> Datos de navegación (dirección IP, tipo de navegador), uso de cookies, y la información que nos envía a través de formularios de contacto o inscripción en línea.</li>
+                </ul>
+
+                <h2>3. Uso de la Información</h2>
+                <p>La información recopilada se utiliza exclusivamente para los siguientes fines:</p>
+                <ul>
+                    <li>Administración académica y escolar de estudiantes.</li>
+                    <li>Comunicación con padres de familia sobre el progreso y actividades del estudiante.</li>
+                    <li>Gestión de pagos y procesos administrativos.</li>
+                    <li>Cumplimiento de la normativa educativa, de seguridad y legal vigente en Guatemala.</li>
+                    <li>Mejora de nuestros servicios y del sitio web.</li>
+                </ul>
+
+                <h2>4. Compartir y Divulgar la Información</h2>
+                <p>El CEN no vende, alquila ni divulga su información personal a terceros no autorizados. Solo compartimos su información en las siguientes circunstancias:</p>
+                <ul>
+                    <li>Con su consentimiento explícito.</li>
+                    <li>Para cumplir con una obligación legal, una orden judicial o un requerimiento de una autoridad gubernamental guatemalteca competente.</li>
+                    <li>Con proveedores de servicios que nos ayudan a operar la institución (por ejemplo, plataformas de gestión académica), bajo estrictos acuerdos de confidencialidad.</li>
+                </ul>
+
+                <h2>5. Seguridad de la Información</h2>
+                <p>Implementamos medidas de seguridad administrativas, técnicas y físicas para proteger su información personal contra el acceso no autorizado, la pérdida, el uso indebido o la alteración. Estas medidas incluyen, pero no se limitan a, firewalls, cifrado de datos y políticas de acceso restringido.</p>
+
+                <h2>6. Base Legal y Legislación Aplicable en Guatemala</h2>
+                <p>Esta política de privacidad se rige por los principios de la legislación guatemalteca, incluyendo:</p>
+                <ul>
+                    <li>La <strong>Constitución Política de la República de Guatemala</strong>, que protege la inviolabilidad de la correspondencia y los datos personales.</li>
+                    <li>Disposiciones del <strong>Código Civil</strong> y otras leyes que resguardan la honra y la privacidad.</li>
+                </ul>
+                <p>Nos adherimos a estos principios para garantizar que la recopilación y el tratamiento de sus datos se realicen de manera lícita, leal y transparente. El responsable del tratamiento de los datos es el Centro Educativo del Norte.</p>
+
+                <h2>7. Derechos del Titular de la Información</h2>
+                <p>Usted tiene derecho a ejercer los siguientes derechos sobre su información personal:</p>
+                <ul>
+                    <li><strong>Acceso:</strong> Solicitar una copia de los datos que tenemos sobre usted.</li>
+                    <li><strong>Rectificación:</strong> Pedir la corrección de datos inexactos o incompletos.</li>
+                    <li><strong>Cancelación:</strong> Solicitar la eliminación de sus datos, siempre que no exista una obligación legal o un interés legítimo para su conservación.</li>
+                    <li><strong>Oposición:</strong> Oponerse al uso de sus datos para fines específicos.</li>
+                </ul>
+                <p>Para ejercer estos derechos, puede contactarnos a través de los medios indicados en la sección de contacto.</p>
+
+                <h2>8. Política de Cookies</h2>
+                <p>Nuestro sitio web utiliza cookies para mejorar su experiencia de navegación. Las cookies son pequeños archivos de texto que se almacenan en su dispositivo. Utilizamos:</p>
+                <ul>
+                    <li><strong>Cookies Esenciales:</strong> Para el funcionamiento básico del sitio.</li>
+                    <li><strong>Cookies de Rendimiento:</strong> Para analizar el uso del sitio y mejorar su funcionamiento.</li>
+                </ul>
+                <p>Al aceptar nuestra política de cookies, usted consiente el uso de estas herramientas para los fines descritos. Puede gestionar sus preferencias de cookies a través de la configuración de su navegador.</p>
+
+                <h2>9. Cambios a la Política de Privacidad</h2>
+                <p>Nos reservamos el derecho de modificar esta política en cualquier momento. Cualquier cambio será publicado en esta página y entrará en vigor de inmediato. Le recomendamos revisarla periódicamente.</p>
+
+                <h2>10. Contacto</h2>
+                <p>Si tiene preguntas o inquietudes sobre esta política de privacidad o sobre el tratamiento de sus datos, por favor, contáctenos:</p>
+                <ul>
+                    <li>**Correo Electrónico:** centroeducativo2006@yahoo.es</li>
+                    <li>**Teléfono:** 2255 2038</li>
+                    <li>**Dirección:** 12 av. A 11 - 63, zona 17 Finca Vista Hermosa, Guatemala City, Guatemala</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Centro Educativo del Norte</h3>
+                <p>Formando líderes del futuro con excelencia académica y valores sólidos desde 1980. Con 44 años de experiencia comprometidos con el desarrollo integral de cada estudiante.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>📍 12 av. A 11 - 63, zona 17 Finca Vista Hermosa, Guatemala City, Guatemala</p>
+                <p>📞 2255 2038</p>
+                <p>✉️ centroeducativo2006@yahoo.es</p>
+                <p>🌐 www.centroeducativonorte.edu.gt</p>
+            </div>
+            <div class="footer-section">
+                <h3>Horarios de Atención</h3>
+                <p>Lunes a Viernes: 7:00 AM - 6:00 PM</p>
+                <p>Sábados: 8:00 AM - 12:00 PM</p>
+                <p>Domingos: Cerrado</p>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <p><a href="https://www.facebook.com/p/Centro-Educativo-del-Norte-100063472515467/?locale=es_LA" target="_blank">Facebook</a></p>
+                <p><a href="https://www.instagram.com/centroeducativodelnorte/" target="_blank">Instagram</a></p>
+                <p><a href="https://www.tiktok.com/@centroeducativodelnorte" target="_blank">TikTok</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Centro Educativo del Norte - CEN. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

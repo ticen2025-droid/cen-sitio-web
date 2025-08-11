@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividades Extracurriculares - CEN</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+        
+        :root {
+            --primary-color: #1e3a8a;
+            --secondary-color: #f8fafc;
+            --accent-color: #fbbf24;
+            --success-color: #10b981;
+            --text-color: #1e293b;
+            --light-text-color: #64748b;
+            --white: #ffffff;
+            --gradient-1: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            --gradient-2: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+            --gradient-3: linear-gradient(135deg, #1e3a8a 0%, #fbbf24 100%);
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            scroll-behavior: smooth;
+        }
+
+        /* --- Header Canva-style --- */
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(99, 102, 241, 0.1);
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: var(--shadow-sm);
+        }
+        .logo-link {
+            transition: transform 0.3s ease;
+        }
+        .logo-link:hover {
+            transform: scale(1.05);
+        }
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+        .nav-menu a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .nav-menu a:hover {
+            background-color: rgba(99, 102, 241, 0.1);
+            color: var(--primary-color);
+        }
+        .nav-cta {
+            background: var(--gradient-1) !important;
+            color: white !important;
+            padding: 0.75rem 1.5rem !important;
+            border-radius: 25px !important;
+            font-weight: 600 !important;
+            box-shadow: var(--shadow-md);
+        }
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* --- Estilos de la página de subsección --- */
+        .subpage-hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 8rem 5%;
+            text-align: center;
+        }
+        .subpage-hero-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            line-height: 1.1;
+        }
+        .subpage-content {
+            padding: 4rem 5%;
+        }
+        .subpage-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            margin-bottom: 4rem;
+        }
+        .subpage-section h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 1rem;
+        }
+        .subpage-section p {
+            font-size: 1.1rem;
+            color: var(--light-text-color);
+            margin-bottom: 1.5rem;
+        }
+        .subpage-section ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .subpage-section ul li {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid var(--success-color);
+            border-radius: 10px;
+            box-shadow: var(--shadow-sm);
+            font-weight: 500;
+            color: var(--text-color);
+        }
+        .subpage-section a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+        .subpage-section a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Footer Canva-style --- */
+        .footer {
+            background: var(--text-color);
+            color: white;
+            padding: 4rem 5% 2rem;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        .footer-section h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--accent-color);
+        }
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            line-height: 1.8;
+            transition: color 0.3s ease;
+        }
+        .footer-section a:hover { color: var(--accent-color); }
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        @media (max-width: 768px) {
+            .header {
+                padding: 1rem 3%;
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .nav-menu {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo-link" aria-label="Volver a la página de inicio">
+            <img src="http://googleusercontent.com/image_generation_content/0" alt="Logotipo del Centro Educativo del Norte" class="logo-img">
+        </a>
+        <nav class="nav-menu" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="index.html#servicios">Servicios</a>
+            <a href="index.html#nosotros">Nosotros</a>
+            <a href="index.html#contacto">Contacto</a>
+            <a href="index.html#contacto" class="nav-cta">Inscríbete</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="subpage-hero">
+            <div class="subpage-section">
+                <h1 class="subpage-hero-title">Actividades Extracurriculares</h1>
+            </div>
+        </section>
+
+        <section class="subpage-content">
+            <div class="subpage-section">
+                <h2>Desarrollo Integral Fuera del Aula</h2>
+                <p>Las actividades extracurriculares son un componente esencial de nuestra propuesta educativa. Buscamos que los estudiantes descubran sus talentos, desarrollen habilidades sociales y fortalezcan su confianza a través de una variedad de programas.</p>
+                <p>Ofrecemos opciones para todos los intereses, desde deportes y artes hasta ciencia y tecnología, fomentando un balance saludable entre la vida académica y personal.</p>
+            </div>
+
+            <div class="subpage-section">
+                <h2>Nuestra Oferta de Clubes y Talleres</h2>
+                <ul>
+                    <li>Clubes deportivos (fútbol, baloncesto, natación)</li>
+                    <li>Talleres de arte (pintura, teatro, escultura)</li>
+                    <li>Clases de música (instrumentos, coro)</li>
+                    <li>Club de ciencia e ingeniería</li>
+                    <li>Talleres de ajedrez y lógica</li>
+                </ul>
+            </div>
+            
+            <div class="subpage-section">
+                <h2>Impacto en los Estudiantes</h2>
+                <p>Participar en estas actividades complementarias promueve:</p>
+                <ul>
+                    <li>El trabajo en equipo y el liderazgo.</li>
+                    <li>La creatividad y la expresión personal.</li>
+                    <li>Una disciplina y gestión del tiempo efectivas.</li>
+                    <li>La creación de lazos de amistad duraderos.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Centro Educativo del Norte</h3>
+                <p>Formando líderes del futuro con excelencia académica y valores sólidos desde 1980. Con 44 años de experiencia comprometidos con el desarrollo integral de cada estudiante.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>📍 12 av. A 11 - 63, zona 17 Finca Vista Hermosa, Guatemala City, Guatemala</p>
+                <p>📞 2255 2038</p>
+                <p>✉️ centroeducativo2006@yahoo.es</p>
+                <p>🌐 www.centroeducativonorte.edu.gt</p>
+            </div>
+            <div class="footer-section">
+                <h3>Horarios de Atención</h3>
+                <p>Lunes a Viernes: 7:00 AM - 6:00 PM</p>
+                <p>Sábados: 8:00 AM - 12:00 PM</p>
+                <p>Domingos: Cerrado</p>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <p><a href="https://www.facebook.com/p/Centro-Educativo-del-Norte-100063472515467/?locale=es_LA" target="_blank">Facebook</a></p>
+                <p><a href="https://www.instagram.com/centroeducativodelnorte/" target="_blank">Instagram</a></p>
+                <p><a href="https://www.tiktok.com/@centroeducativodelnorte" target="_blank">TikTok</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Centro Educativo del Norte - CEN. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
