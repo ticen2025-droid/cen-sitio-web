@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Programas de Excelencia - CEN</title>
+    <link rel="icon" href="logo.png" type="image/png">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
         
@@ -112,7 +113,11 @@
         .subpage-section {
             max-width: 1200px;
             margin: 0 auto;
-            margin-bottom: 4rem;
+            margin-bottom: 3rem;
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
         }
         .subpage-section h2 {
             font-family: 'Poppins', sans-serif;
@@ -122,24 +127,26 @@
             border-left: 5px solid var(--accent-color);
             padding-left: 1rem;
         }
+        .subpage-section h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            color: var(--text-color);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
         .subpage-section p {
             font-size: 1.1rem;
             color: var(--light-text-color);
             margin-bottom: 1.5rem;
         }
         .subpage-section ul {
-            list-style-type: none;
-            padding-left: 0;
+            list-style-type: disc;
+            padding-left: 2rem;
+            color: var(--light-text-color);
+            margin-bottom: 1.5rem;
         }
         .subpage-section ul li {
-            background: white;
-            padding: 1.5rem;
-            margin-bottom: 1rem;
-            border-left: 5px solid var(--success-color);
-            border-radius: 10px;
-            box-shadow: var(--shadow-sm);
-            font-weight: 500;
-            color: var(--text-color);
+            margin-bottom: 0.5rem;
         }
         .subpage-section a {
             color: var(--primary-color);
@@ -204,7 +211,7 @@
 <body>
     <header class="header">
         <a href="index.html" class="logo-link" aria-label="Volver a la página de inicio">
-            <img src="http://googleusercontent.com/image_generation_content/0" alt="Logotipo del Centro Educativo del Norte" class="logo-img">
+            <img src="logo.png" alt="Logotipo del Centro Educativo del Norte" class="logo-img">
         </a>
         <nav class="nav-menu" aria-label="Navegación principal">
             <a href="index.html">Inicio</a>
@@ -217,36 +224,53 @@
 
     <main>
         <section class="subpage-hero">
-            <div class="subpage-section">
+            <div class="subpage-section" style="background: none; box-shadow: none;">
                 <h1 class="subpage-hero-title">Programas de Excelencia</h1>
             </div>
         </section>
 
         <section class="subpage-content">
             <div class="subpage-section">
-                <h2>Impulsando el Potencial al Máximo</h2>
-                <p>Nuestros Programas de Excelencia están diseñados para identificar y nutrir a estudiantes con habilidades sobresalientes, ofreciéndoles desafíos académicos y oportunidades que los motiven a alcanzar su máximo potencial.</p>
-                <p>A través de estos programas, los estudiantes participan en talleres avanzados, competencias académicas y proyectos de investigación que los preparan para las universidades más exigentes del país y del extranjero.</p>
-            </div>
-
-            <div class="subpage-section">
-                <h2>Componentes Clave</h2>
+                <h2>1. Programa de Liderazgo y Emprendimiento</h2>
+                <p>Este programa está diseñado para cultivar en los estudiantes las habilidades necesarias para convertirse en líderes del mañana. A través de metodologías innovadoras y proyectos prácticos, se fomenta la creatividad, el pensamiento crítico y la capacidad de resolver problemas.</p>
+                <h3>Componentes Clave:</h3>
                 <ul>
-                    <li>Clases y talleres avanzados en áreas STEM (Ciencia, Tecnología, Ingeniería y Matemáticas)</li>
-                    <li>Participación en olimpiadas de matemáticas y ciencias</li>
-                    <li>Proyectos de investigación guiados</li>
-                    <li>Preparación para certificaciones internacionales</li>
+                    <li>Talleres de oratoria y debate.</li>
+                    <li>Proyectos de emprendimiento social y tecnológico.</li>
+                    <li>Simulacros de gestión empresarial.</li>
                 </ul>
             </div>
             
             <div class="subpage-section">
-                <h2>Requisitos de Admisión</h2>
-                <p>La admisión a estos programas se basa en:</p>
+                <h2>2. Programa de Ciencias y Robótica</h2>
+                <p>Nuestros estudiantes se sumergen en el fascinante mundo de la ciencia y la tecnología. El programa busca despertar el interés por las disciplinas STEM (Ciencia, Tecnología, Ingeniería y Matemáticas) desde temprana edad.</p>
+                <h3>Componentes Clave:</h3>
                 <ul>
-                    <li>Excelencia académica demostrada.</li>
-                    <li>Resultados destacados en evaluaciones internas.</li>
-                    <li>Recomendaciones de docentes.</li>
-                    <li>Entrevista personal con el comité de excelencia.</li>
+                    <li>Laboratorios de ciencias equipados con tecnología de punta.</li>
+                    <li>Clases de robótica y programación.</li>
+                    <li>Participación en ferias de ciencia y competencias de robótica.</li>
+                </ul>
+            </div>
+
+            <div class="subpage-section">
+                <h2>3. Programa de Artes y Cultura</h2>
+                <p>Creemos en el desarrollo integral, por lo que ofrecemos un programa que fomenta la expresión artística y el aprecio por la cultura. Los estudiantes tienen la oportunidad de explorar y desarrollar sus talentos en diversas áreas.</p>
+                <h3>Componentes Clave:</h3>
+                <ul>
+                    <li>Talleres de música, teatro y artes plásticas.</li>
+                    <li>Visitas a museos y centros culturales.</li>
+                    <li>Presentaciones artísticas anuales.</li>
+                </ul>
+            </div>
+
+            <div class="subpage-section">
+                <h2>4. Programa de Bilingüismo Avanzado</h2>
+                <p>Más allá de un programa de inglés básico, este enfoque busca que los estudiantes alcancen un nivel avanzado de fluidez, permitiéndoles desenvolverse con confianza en un contexto global.</p>
+                <h3>Componentes Clave:</h3>
+                <ul>
+                    <li>Clases impartidas 100% en inglés por docentes certificados.</li>
+                    <li>Certificaciones internacionales de idioma.</li>
+                    <li>Proyectos de intercambio cultural.</li>
                 </ul>
             </div>
         </section>
@@ -279,7 +303,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 Centro Educativo del Norte - CEN. Todos los derechos reservados.</p>
+            <p>&copy; 2025 Centro Educativo del Norte - CEN. Todos los derechos reservados.</p>
         </div>
     </footer>
 </body>

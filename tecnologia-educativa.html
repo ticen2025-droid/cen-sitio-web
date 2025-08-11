@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tecnología Educativa - CEN</title>
+    <link rel="icon" href="logo.png" type="image/png">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
         
@@ -112,7 +113,11 @@
         .subpage-section {
             max-width: 1200px;
             margin: 0 auto;
-            margin-bottom: 4rem;
+            margin-bottom: 3rem;
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
         }
         .subpage-section h2 {
             font-family: 'Poppins', sans-serif;
@@ -122,24 +127,26 @@
             border-left: 5px solid var(--accent-color);
             padding-left: 1rem;
         }
+        .subpage-section h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            color: var(--text-color);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
         .subpage-section p {
             font-size: 1.1rem;
             color: var(--light-text-color);
             margin-bottom: 1.5rem;
         }
         .subpage-section ul {
-            list-style-type: none;
-            padding-left: 0;
+            list-style-type: disc;
+            padding-left: 2rem;
+            color: var(--light-text-color);
+            margin-bottom: 1.5rem;
         }
         .subpage-section ul li {
-            background: white;
-            padding: 1.5rem;
-            margin-bottom: 1rem;
-            border-left: 5px solid var(--success-color);
-            border-radius: 10px;
-            box-shadow: var(--shadow-sm);
-            font-weight: 500;
-            color: var(--text-color);
+            margin-bottom: 0.5rem;
         }
         .subpage-section a {
             color: var(--primary-color);
@@ -204,7 +211,7 @@
 <body>
     <header class="header">
         <a href="index.html" class="logo-link" aria-label="Volver a la página de inicio">
-            <img src="http://googleusercontent.com/image_generation_content/0" alt="Logotipo del Centro Educativo del Norte" class="logo-img">
+            <img src="logo.png" alt="Logotipo del Centro Educativo del Norte" class="logo-img">
         </a>
         <nav class="nav-menu" aria-label="Navegación principal">
             <a href="index.html">Inicio</a>
@@ -217,37 +224,41 @@
 
     <main>
         <section class="subpage-hero">
-            <div class="subpage-section">
+            <div class="subpage-section" style="background: none; box-shadow: none;">
                 <h1 class="subpage-hero-title">Tecnología Educativa</h1>
             </div>
         </section>
 
         <section class="subpage-content">
             <div class="subpage-section">
-                <h2>Innovación en el Aprendizaje</h2>
-                <p>Nuestra institución integra la tecnología como una herramienta fundamental para el aprendizaje. A través de aulas digitales, laboratorios de computación y programas de robótica, preparamos a los estudiantes para el futuro.</p>
-                <p>Fomentamos el uso responsable y creativo de la tecnología para la investigación, la colaboración y la producción de proyectos innovadores, desarrollando habilidades digitales esenciales para el siglo XXI.</p>
-            </div>
-
-            <div class="subpage-section">
-                <h2>Programas y Herramientas</h2>
-                <ul>
-                    <li>Laboratorio de Robótica y Programación</li>
-                    <li>Plataformas educativas y recursos digitales</li>
-                    <li>Uso de dispositivos interactivos en el aula</li>
-                    <li>Cursos de alfabetización digital</li>
-                </ul>
+                <h2>1. Nuestra Visión Tecnológica</h2>
+                <p>En el Centro Educativo del Norte, la tecnología no es solo una herramienta, sino una parte integral de nuestro modelo educativo. Buscamos preparar a los estudiantes para un mundo digital, fomentando su pensamiento crítico, creatividad y habilidades de colaboración a través del uso ético e innovador de la tecnología.</p>
             </div>
             
             <div class="subpage-section">
-                <h2>Beneficios Clave</h2>
-                <p>La integración tecnológica en nuestro currículo ofrece una serie de ventajas:</p>
+                <h2>2. Infraestructura y Herramientas</h2>
+                <p>Contamos con una infraestructura tecnológica de vanguardia para asegurar un aprendizaje dinámico y efectivo:</p>
                 <ul>
-                    <li>Mejora el pensamiento lógico y la resolución de problemas.</li>
-                    <li>Estimula la creatividad y el trabajo en equipo.</li>
-                    <li>Prepara a los estudiantes para carreras en tecnología.</li>
-                    <li>Facilita el acceso a información y recursos globales.</li>
+                    <li>**Aulas Digitales:** Equipadas con proyectores interactivos y acceso a internet de alta velocidad en todos los salones.</li>
+                    <li>**Laboratorios de Computación y Robótica:** Espacios dedicados para la exploración de la programación, diseño 3D y ensamblaje de robots.</li>
+                    <li>**Plataformas de Aprendizaje en Línea:** Utilizamos plataformas educativas que permiten a los estudiantes acceder a recursos, tareas y comunicarse con sus maestros de forma segura.</li>
+                    <li>**Dispositivos y Software:** Promovemos el uso de dispositivos como tablets y laptops, integrando software educativo que complementa los planes de estudio.</li>
                 </ul>
+            </div>
+
+            <div class="subpage-section">
+                <h2>3. Programas y Proyectos Tecnológicos</h2>
+                <p>Nuestros estudiantes participan en proyectos que desarrollan sus competencias digitales y su creatividad:</p>
+                <ul>
+                    <li>**Clases de Robótica y Programación:** Desde pre-primaria, introducimos conceptos básicos de codificación y robótica de manera lúdica.</li>
+                    <li>**Diseño Gráfico y Multimedia:** Talleres para crear contenido digital, editar videos y diseñar presentaciones.</li>
+                    <li>**Seguridad y Ciudadanía Digital:** Educamos a los estudiantes sobre el uso responsable de la tecnología, la protección de su privacidad y el respeto en el entorno en línea.</li>
+                </ul>
+            </div>
+
+            <div class="subpage-section">
+                <h2>4. Capacitación Docente Continua</h2>
+                <p>Nuestro equipo docente recibe capacitación constante para integrar eficazmente la tecnología en sus clases. Esto asegura que la tecnología no solo se utilice, sino que potencie el proceso de enseñanza-aprendizaje y prepare a los estudiantes para los desafíos del futuro.</p>
             </div>
         </section>
     </main>
@@ -279,7 +290,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 Centro Educativo del Norte - CEN. Todos los derechos reservados.</p>
+            <p>&copy; 2025 Centro Educativo del Norte - CEN. Todos los derechos reservados.</p>
         </div>
     </footer>
 </body>
